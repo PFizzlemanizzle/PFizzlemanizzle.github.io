@@ -38,9 +38,9 @@
   </ul>
   <p>Paper Planner's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-  <h2>OneDrive sync</h2>
+  <h2>Syncing between devices</h2>
   <p>Syncing is optional. If you turn it on, the app saves a copy of your planner as a file in a <em>Paper Planner</em> folder in your own OneDrive, and Microsoft's OneDrive app uploads it to your OneDrive account. The developer has no access to it.</p>
-  <p>On a tablet you can instead sign in to Microsoft from the app, so it saves and reads the sync files in your OneDrive itself. It then asks Microsoft for permission to read and write your OneDrive files and to stay signed in, and uses that only for the two sync files in the <em>Paper Planner</em> folder. The app talks directly to Microsoft; nothing is sent to the developer. To stay signed in, it keeps a Microsoft sign-in key in the app's private storage on the tablet, left out of Android's own backups. Stopping syncing in the app's menu signs out and deletes that key, and you can remove the app's access at any time at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
+  <p>You can instead sync through your own Google Drive. You sign in with Google (on a PC in your browser, on a tablet or phone with a Google account already on it), and Paper Planner asks only for permission to use the files it creates in your Drive (Google's "drive.file" permission): it keeps its sync files in a <em>Paper Planner</em> folder there and cannot see any other file in your Drive. The app talks directly to Google; your planner is never sent to the developer. On a PC the sign-in key is saved encrypted by Windows, as for Google Calendar; on a tablet or phone Android keeps the permission. Turning syncing off in the app's menu signs out, and you can remove the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
   <h2>Children</h2>
   <p>Paper Planner is not directed at children under 13.</p>
